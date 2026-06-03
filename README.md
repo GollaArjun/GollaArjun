@@ -1,31 +1,209 @@
-# 💫 About Me:
-## 👨‍💻 About Me<br><br>Hi, I'm Arjun Yadav, a passionate Python Full Stack Developer and Cybersecurity Enthusiast from India.<br><br>🎓 Computer Science student with strong interest in Software Development, Web Technologies, and Cybersecurity.<br><br>💻 Skilled in:<br>- Python<br>- Django<br>- Flask<br>- HTML, CSS, JavaScript<br>- MySQL<br>- Git & GitHub<br><br>🚀 Currently working on:<br>- Multi-Tenant Property Management SaaS Platform<br>- Full Stack Web Applications<br>- Cybersecurity Labs and CTF Challenges<br><br>🌱 Currently learning:<br>- Advanced Django Development<br>- Cloud Technologies<br>- Cybersecurity & Ethical Hacking<br><br>🎯 Career Goal:<br>To become a skilled Software Engineer and Cybersecurity Professional by building impactful and secure applications.<br>
+# 👨‍💻 Arjun Yadav | Python Full Stack Developer & Cybersecurity Enthusiast
 
+### 🚀 Building Applications. Securing Systems. Solving Problems.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/profile.php?id=100077425847004) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/arjun_yadav_47/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/arjun1839699/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@aarjun42730) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gollaarjuncse2026@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=GollaArjun&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=GollaArjun&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=GollaArjun&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=GollaArjun&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=GollaArjun&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&width=500&lines=Python+Full+Stack+Developer;Cybersecurity+Enthusiast;SaaS+Application+Builder;Always+Learning+New+Technologies" />
 
 ---
-[![](https://komarev.com/ghpvc/?username=GollaArjun&icon=0&color=0)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/Buy Me a Coffee) 
+## 👋 About Me
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I am **Arjun Yadav**, a passionate **Python Full Stack Developer** and **Cybersecurity Enthusiast** focused on building scalable web applications, learning security concepts, and creating real-world software solutions.
+
+🌱 Currently learning Advanced Django, Cloud Computing, Cybersecurity, and SaaS Architecture
+
+👯 Open to collaborate on Full Stack Development, SaaS Platforms, Python Projects, and Cybersecurity Labs
+
+💬 Ask me about Python, Django, Flask, Web Development, GitHub, and Cybersecurity
+
+📫 Reach me at: [your-email@example.com](mailto:your-email@example.com)
+
+⚡ Motto: Build Secure. Learn Continuously. Deliver Quality.
+
+---
+
+# 🧬 Developer Identity
+
+| 👤 Name    | Arjun Yadav                                        |
+| ---------- | -------------------------------------------------- |
+| 💻 Role    | Python Full Stack Developer                        |
+| 🔒 Focus   | Cybersecurity & Secure Development                 |
+| 🎯 Mission | Build. Secure. Innovate.                           |
+| 🚀 Goal    | Become a Software Engineer & Security Professional |
+
+---
+
+# 🛠️ Technology Arsenal
+
+## 💻 Programming Languages
+
+* Python
+* JavaScript
+* HTML5
+* CSS3
+* SQL
+
+## ⚙️ Frameworks & Libraries
+
+* Django
+* Flask
+* Bootstrap
+* Tailwind CSS
+* REST APIs
+
+## 🗄️ Databases
+
+* MySQL
+* SQLite
+
+## ☁️ Tools & Platforms
+
+* Git
+* GitHub
+* VS Code
+* Linux
+* Netlify
+* Postman
+
+---
+
+# 🚀 Areas I'm Building Mastery In
+
+## 🌐 Full Stack Development
+
+Building responsive web applications using Django and modern frontend technologies.
+
+## ☁️ SaaS Development
+
+Developing Multi-Tenant SaaS Platforms with scalable architecture.
+
+## 🔒 Cybersecurity
+
+Learning Web Security, OWASP Top 10, Ethical Hacking, and Security Testing.
+
+## 🐍 Python Automation
+
+Creating automation tools and productivity scripts using Python.
+
+---
+
+# 📊 Skill Matrix
+
+| Domain                 | Current Focus            | Professional Output    |
+| ---------------------- | ------------------------ | ---------------------- |
+| Python Development     | Backend Systems          | Scalable Applications  |
+| Full Stack Development | Django + Frontend        | Production Web Apps    |
+| SaaS Architecture      | Multi-Tenant Systems     | Enterprise Solutions   |
+| Cybersecurity          | OWASP & Security Testing | Secure Applications    |
+| Database Management    | MySQL & SQL              | Optimized Data Systems |
+| Automation             | Python Scripts           | Efficient Workflows    |
+
+---
+
+# 🚀 Featured Projects
+
+## 🏢 Multi-Tenant Property Management SaaS
+
+A complete SaaS platform for property owners, tenants, and administrators.
+
+### Features:
+
+* Multi-Tenant Architecture
+* Authentication & Authorization
+* Property Management
+* Tenant Management
+* Dashboard Analytics
+* Payment Tracking
+
+---
+
+## 👤 Face Recognition Attendance System
+
+Python-based attendance management using OpenCV and facial recognition.
+
+### Features:
+
+* Real-time Face Detection
+* Attendance Tracking
+* CSV Report Generation
+* User Registration
+
+---
+
+## 🔒 Cybersecurity Labs & CTF Challenges
+
+Practical security exercises focused on:
+
+* Web Security
+* Enumeration
+* Vulnerability Assessment
+* Reporting Methodologies
+
+---
+
+# 🕵️ Current Operations
+
+```
+┌──(Arjun㉿developer-lab)-[~/growth]
+├─ Learning: Django, Cloud Computing, Cybersecurity
+├─ Building: SaaS Platforms & Python Applications
+├─ Practicing: Full Stack Development & Security
+├─ Improving: System Design & Problem Solving
+└─ Mission: Become a Professional Software Engineer
+```
+
+---
+
+# 🧠 Learning Roadmap
+
+Python Development         ████████████████████░   95%
+
+Django Framework           ██████████████████░░░   90%
+
+Full Stack Development     █████████████████░░░░   85%
+
+Cybersecurity              ██████████████░░░░░░░   75%
+
+Cloud Computing            ███████████░░░░░░░░░░   60%
+
+System Design              ███████████░░░░░░░░░░   60%
+
+SaaS Architecture          ████████████████░░░░░   80%
+
+---
+
+# 🏆 GitHub Battlefield
+
+### 📈 GitHub Stats
+
+Add GitHub Stats Card Here
+
+### 🔥 GitHub Streak
+
+Add Streak Stats Here
+
+### 💻 Most Used Languages
+
+Add Top Languages Card Here
+
+### 🏆 GitHub Trophies
+
+Add Trophy Card Here
+
+---
+
+# 🌐 Connect With Me
+
+💼 LinkedIn: Your LinkedIn URL
+
+📧 Email: [your-email@example.com](mailto:your-email@example.com)
+
+💻 GitHub: https://github.com/GollaArjun
+
+---
+
+# 🧩 Signature Mindset
+
+"Technology is not just about writing code. It's about solving problems, building value, and creating secure solutions that make a difference."
+
+⭐ Building one project at a time. Learning one lesson at a time. Growing every day.
